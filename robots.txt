@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Sitemap URL is added by configure-seo.py after the live URL is known.

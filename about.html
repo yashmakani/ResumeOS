@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Editor & Live Preview | ResumeOS</title>
+<meta name="description" content="Edit your resume in the ResumeOS workspace, choose a template, preview changes and export an A4 PDF.">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="builder-base.css">
+<link rel="stylesheet" href="template-preview.css">
+<link rel="stylesheet" href="builder-ui.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-left">
+    <button class="btn btn-ghost btn-icon" id="menu-btn" onclick="toggleSidebar()" title="Menu" style="display:none;">☰</button>
+    <a class="topbar-logo" href="index.html"><img src="assets/icon.svg" alt="">ResumeOS</a><span class="workspace-label">/ Resume workspace</span>
+  </div>
+  <div class="topbar-actions">
+    <span id="save-status" role="status">Ready</span><button class="btn btn-ghost btn-sm" onclick="resetDraft()" title="Clear resume">Reset</button><button class="btn btn-primary btn-sm" onclick="exportPDF()">↓ <span>PDF</span></button>
+  </div>
+</div>
+
+<!-- APP SHELL -->
+<div class="app-shell">
+
+  <div class="sidebar-overlay" id="sidebar-overlay" onclick="closeSidebar()"></div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-section">
+      <div class="section-label">Sections</div>
+      <div class="nav-item active" id="nav-personal" onclick="scrollToSection('personal')"><span class="icon">👤</span> Personal Info</div>
+      <div class="nav-item" id="nav-summary" onclick="scrollToSection('summary')"><span class="icon">📝</span> Summary</div>
+      <div class="nav-item" id="nav-experience" onclick="scrollToSection('experience')"><span class="icon">💼</span> Experience</div>
+      <div class="nav-item" id="nav-education" onclick="scrollToSection('education')"><span class="icon">🎓</span> Education</div>
+      <div class="nav-item" id="nav-skills" onclick="scrollToSection('skills')"><span class="icon">⚡</span> Skills</div>
+      <div class="nav-item" id="nav-projects" onclick="scrollToSection('projects')"><span class="icon">🔧</span> Projects</div>
+    </div>
+    <div class="sidebar-section">
+      <div class="section-label">Template</div>
+      <div class="templates-grid">
+        <div class="tpl-card active" id="tpl-executive" onclick="setTemplate('executive')">
+          <div class="tpl-thumb" style="background:#1a2744;">
+            <div class="tpl-line" style="background:#c9a96e;height:3px;width:55%;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.35);height:2px;width:38%;"></div>
+            <div style="margin-top:auto;display:flex;flex-direction:column;gap:2px;">
+              <div class="tpl-line" style="background:rgba(255,255,255,0.18);height:1px;width:100%;"></div>
+              <div class="tpl-line" style="background:rgba(255,255,255,0.13);height:1px;width:80%;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Executive</div>
+        </div>
+        <div class="tpl-card" id="tpl-modern" onclick="setTemplate('modern')">
+          <div class="tpl-thumb" style="background:#f0f4ff;display:grid;grid-template-columns:28px 1fr;gap:4px;padding:5px;align-items:start;">
+            <div style="background:linear-gradient(135deg,#2563eb,#7c3aed);border-radius:50%;width:22px;height:22px;"></div>
+            <div style="display:flex;flex-direction:column;gap:2px;padding-top:2px;">
+              <div class="tpl-line" style="background:#111;height:3px;width:65%;"></div>
+              <div class="tpl-line" style="background:#2563eb;height:2px;width:42%;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Modern</div>
+        </div>
+        <div class="tpl-card" id="tpl-minimal" onclick="setTemplate('minimal')">
+          <div class="tpl-thumb" style="background:white;padding:7px;">
+            <div class="tpl-line" style="background:#111;height:4px;width:50%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#aaa;height:2px;width:33%;margin-bottom:7px;"></div>
+            <div style="display:flex;gap:4px;">
+              <div style="width:24px;flex-shrink:0;"><div style="background:#ddd;height:2px;width:100%;border-radius:1px;"></div></div>
+              <div style="flex:1;display:flex;flex-direction:column;gap:2px;">
+                <div class="tpl-line" style="background:#333;height:2px;width:78%;"></div>
+                <div class="tpl-line" style="background:#ccc;height:2px;width:58%;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="tpl-name">Minimal</div>
+        </div>
+        <div class="tpl-card" id="tpl-classic" onclick="setTemplate('classic')">
+          <div class="tpl-thumb" style="background:white;padding:7px;text-align:center;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;margin-bottom:4px;">
+              <div class="tpl-line" style="background:#111;height:3px;width:65%;"></div>
+              <div class="tpl-line" style="background:#111;height:1px;width:100%;"></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:2px;">
+              <div class="tpl-line" style="background:#333;height:2px;width:48%;margin:0 auto;"></div>
+              <div class="tpl-line" style="background:#ccc;height:2px;width:88%;margin:0 auto;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Classic</div>
+        </div>
+        <div class="tpl-card" id="tpl-bold" onclick="setTemplate('bold')">
+          <div class="tpl-thumb" style="background:#111;border-left:4px solid #f59e0b;padding:6px;">
+            <div class="tpl-line" style="background:#f59e0b;height:3px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#555;height:2px;width:40%;margin-bottom:6px;"></div>
+            <div style="display:flex;flex-direction:column;gap:2px;">
+              <div class="tpl-line" style="background:#f59e0b;height:1px;width:100%;"></div>
+              <div class="tpl-line" style="background:#333;height:1px;width:80%;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Bold</div>
+        </div>
+        <div class="tpl-card" id="tpl-elegant" onclick="setTemplate('elegant')">
+          <div class="tpl-thumb" style="background:white;padding:7px;border-top:3px double #b8860b;text-align:center;">
+            <div class="tpl-line" style="background:#2c2c2c;height:3px;width:65%;margin:0 auto 3px;"></div>
+            <div class="tpl-line" style="background:#b8860b;height:1px;width:80%;margin:0 auto 6px;"></div>
+            <div style="display:flex;flex-direction:column;gap:2px;align-items:center;">
+              <div class="tpl-line" style="background:#b8860b;height:1px;width:40%;"></div>
+              <div class="tpl-line" style="background:#ccc;height:1px;width:85%;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Elegant</div>
+        </div>
+        <div class="tpl-card" id="tpl-tech" onclick="setTemplate('tech')">
+          <div class="tpl-thumb" style="background:#0d1117;padding:6px;">
+            <div style="display:flex;gap:3px;align-items:center;margin-bottom:4px;">
+              <div class="tpl-line" style="background:#3fb950;height:2px;width:8px;"></div>
+              <div class="tpl-line" style="background:#58a6ff;height:3px;width:55%;"></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:2px;">
+              <div class="tpl-line" style="background:#21262d;height:1px;width:100%;"></div>
+              <div class="tpl-line" style="background:#30363d;height:1px;width:70%;"></div>
+              <div class="tpl-line" style="background:#30363d;height:1px;width:85%;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Tech</div>
+        </div>
+        <div class="tpl-card" id="tpl-sidebar" onclick="setTemplate('sidebar')">
+          <div class="tpl-thumb" style="background:white;display:grid;grid-template-columns:32px 1fr;">
+            <div style="background:#1e3a5f;height:100%;padding:4px 3px;display:flex;flex-direction:column;gap:2px;">
+              <div style="width:16px;height:16px;border-radius:50%;background:#2e5481;margin:0 auto 3px;border:1px solid #4a90d9;"></div>
+              <div class="tpl-line" style="background:#4a90d9;height:1px;width:100%;"></div>
+              <div class="tpl-line" style="background:#2e5481;height:1px;width:80%;"></div>
+            </div>
+            <div style="padding:5px;display:flex;flex-direction:column;gap:2px;">
+              <div class="tpl-line" style="background:#1e3a5f;height:3px;width:70%;"></div>
+              <div class="tpl-line" style="background:#ccc;height:1px;width:90%;"></div>
+              <div class="tpl-line" style="background:#ccc;height:1px;width:75%;"></div>
+            </div>
+          </div>
+          <div class="tpl-name">Sidebar</div>
+        </div>
+        <div class="tpl-card" id="tpl-crimson" onclick="setTemplate('crimson')">
+          <div class="tpl-thumb" style="background:#8b0000;padding:6px;">
+            <div class="tpl-line" style="background:white;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#ffb3b3;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.3);height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.2);height:1px;width:75%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Crimson</div>
+        </div>
+        <div class="tpl-card" id="tpl-forest" onclick="setTemplate('forest')">
+          <div class="tpl-thumb" style="background:#1a3a2a;padding:6px;">
+            <div class="tpl-line" style="background:white;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#4caf7d;height:2px;width:42%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:rgba(76,175,125,0.4);height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.15);height:1px;width:80%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Forest</div>
+        </div>
+        <div class="tpl-card" id="tpl-slate" onclick="setTemplate('slate')">
+          <div class="tpl-thumb" style="background:#2d3748;display:grid;grid-template-columns:1fr 32px;gap:0;">
+            <div style="padding:6px;"><div class="tpl-line" style="background:white;height:4px;width:70%;margin-bottom:3px;"></div><div class="tpl-line" style="background:#90cdf4;height:2px;width:50%;"></div></div>
+            <div style="background:#edf2f7;padding:4px 3px;"><div class="tpl-line" style="background:#2d3748;height:1px;width:100%;margin-bottom:2px;"></div><div class="tpl-line" style="background:#ccc;height:1px;width:80%;"></div></div>
+          </div><div class="tpl-name">Slate</div>
+        </div>
+        <div class="tpl-card" id="tpl-violet" onclick="setTemplate('violet')">
+          <div class="tpl-thumb" style="background:linear-gradient(135deg,#6b21a8,#4c1d95);padding:6px;">
+            <div class="tpl-line" style="background:white;height:4px;width:62%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#ddd6fe;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.25);height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.15);height:1px;width:80%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Violet</div>
+        </div>
+        <div class="tpl-card" id="tpl-coral" onclick="setTemplate('coral')">
+          <div class="tpl-thumb" style="background:white;padding:6px;border-bottom:3px solid #ff6b6b;">
+            <div class="tpl-line" style="background:#111;height:4px;width:62%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#ff6b6b;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#ddd;height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:#eee;height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Coral</div>
+        </div>
+        <div class="tpl-card" id="tpl-obsidian" onclick="setTemplate('obsidian')">
+          <div class="tpl-thumb" style="background:#0a0a0a;padding:6px;">
+            <div class="tpl-line" style="background:white;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#555;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#222;height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:#1a1a1a;height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Obsidian</div>
+        </div>
+        <div class="tpl-card" id="tpl-teal" onclick="setTemplate('teal')">
+          <div class="tpl-thumb" style="background:white;padding:0;border-top:3px solid #0d9488;">
+            <div style="padding:5px;"><div class="tpl-line" style="background:#0d9488;height:4px;width:60%;margin-bottom:3px;"></div><div class="tpl-line" style="background:#333;height:2px;width:40%;margin-bottom:4px;"></div><div class="tpl-line" style="background:#ddd;height:1px;width:100%;"></div></div>
+          </div><div class="tpl-name">Teal</div>
+        </div>
+        <div class="tpl-card" id="tpl-copper" onclick="setTemplate('copper')">
+          <div class="tpl-thumb" style="background:#1c1410;padding:6px;border-bottom:2px solid #b87333;">
+            <div class="tpl-line" style="background:#b87333;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#d4956a;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#333;height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:#2a2018;height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Copper</div>
+        </div>
+        <div class="tpl-card" id="tpl-ice" onclick="setTemplate('ice')">
+          <div class="tpl-thumb" style="background:linear-gradient(180deg,#e0f2fe,#f0f9ff);padding:6px;border-bottom:2px solid #bae6fd;">
+            <div class="tpl-line" style="background:#0369a1;height:4px;width:62%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#0ea5e9;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:rgba(3,105,161,0.2);height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:rgba(3,105,161,0.15);height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Ice</div>
+        </div>
+        <div class="tpl-card" id="tpl-noir" onclick="setTemplate('noir')">
+          <div class="tpl-thumb" style="background:white;padding:6px;border-top:4px solid #111;">
+            <div class="tpl-line" style="background:#111;height:5px;width:65%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#777;height:2px;width:45%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#111;height:2px;width:100%;"></div>
+            <div class="tpl-line" style="background:#ddd;height:1px;width:80%;margin-top:3px;"></div>
+          </div><div class="tpl-name">Noir</div>
+        </div>
+        <div class="tpl-card" id="tpl-rose" onclick="setTemplate('rose')">
+          <div class="tpl-thumb" style="background:#fff1f2;padding:6px;border-bottom:2px solid #fb7185;">
+            <div class="tpl-line" style="background:#9f1239;height:4px;width:62%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#fb7185;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#fda4af;height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:#ffe4e6;height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Rose</div>
+        </div>
+        <div class="tpl-card" id="tpl-sand" onclick="setTemplate('sand')">
+          <div class="tpl-thumb" style="background:#fdf6ec;padding:6px;border-bottom:2px solid #c9a96e;">
+            <div class="tpl-line" style="background:#5c3d1e;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#c9a96e;height:2px;width:38%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#e8d5b7;height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:#f0e6d0;height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Sand</div>
+        </div>
+        <div class="tpl-card" id="tpl-midnight" onclick="setTemplate('midnight')">
+          <div class="tpl-thumb" style="background:#0f172a;padding:6px;">
+            <div class="tpl-line" style="background:white;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#94a3b8;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:#38bdf8;height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:#1e293b;height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Midnight</div>
+        </div>
+        <div class="tpl-card" id="tpl-mint" onclick="setTemplate('mint')">
+          <div class="tpl-thumb" style="background:white;padding:0;border-left:4px solid #10b981;">
+            <div style="padding:5px 5px 5px 6px;"><div class="tpl-line" style="background:#064e3b;height:4px;width:58%;margin-bottom:3px;"></div><div class="tpl-line" style="background:#10b981;height:2px;width:38%;margin-bottom:4px;"></div><div class="tpl-line" style="background:#d1fae5;height:1px;width:90%;"></div><div class="tpl-line" style="background:#eee;height:1px;width:72%;margin-top:2px;"></div></div>
+          </div><div class="tpl-name">Mint</div>
+        </div>
+        <div class="tpl-card" id="tpl-dusk" onclick="setTemplate('dusk')">
+          <div class="tpl-thumb" style="background:linear-gradient(135deg,#1e1b4b,#312e81);padding:6px;">
+            <div class="tpl-line" style="background:white;height:4px;width:60%;margin-bottom:3px;"></div>
+            <div class="tpl-line" style="background:#a5b4fc;height:2px;width:40%;margin-bottom:5px;"></div>
+            <div class="tpl-line" style="background:rgba(165,180,252,0.3);height:1px;width:100%;"></div>
+            <div class="tpl-line" style="background:rgba(255,255,255,0.1);height:1px;width:78%;margin-top:2px;"></div>
+          </div><div class="tpl-name">Dusk</div>
+        </div>
+      </div>
+    </div>
+    <div class="sidebar-section strength-section">
+      <div class="section-label">Content checklist</div>
+      <div class="strength-box">
+        <div class="strength-row"><span class="strength-lbl">Completeness</span><span class="strength-pct" id="strength-pct">40%</span></div>
+        <div class="strength-track"><div class="strength-fill" id="strength-bar" style="width:40%;background:var(--accent);"></div></div>
+        <div class="strength-tips" id="strength-tips"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITOR -->
+  <div class="editor mobile-active" id="editor">
+<div class="editor-intro"><div class="eyebrow">YOUR WORKSPACE</div><h1>Build your resume</h1><p>Add your details, choose a style and export when you are ready.</p><div class="editor-tools"><button class="btn btn-ghost" onclick="loadExample()">Try sample data</button><span id="editor-progress">0% complete</span></div></div>
+
+    <div class="editor-section" id="section-personal">
+      <div class="editor-section-header"><div class="editor-section-title">👤 Personal Information</div></div>
+      <div class="editor-section-body">
+
+        <!-- Photo Upload -->
+        <div class="form-row single" style="margin-bottom:16px;">
+          <div class="form-group">
+            <label class="form-label">Profile photo (optional)</label>
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div id="photo-preview-box" onclick="document.getElementById('photo-input').click()" style="width:90px;height:110px;border:2px dashed var(--border);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;background:var(--bg);flex-shrink:0;overflow:hidden;transition:border-color 0.15s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+                <span id="photo-placeholder" style="font-size:28px;margin-bottom:4px;">📷</span>
+                <span id="photo-placeholder-text" style="font-size:10px;color:var(--text3);text-align:center;padding:0 6px;">Click to upload</span>
+                <img id="photo-img-preview" src="" style="display:none;width:100%;height:100%;object-fit:cover;" alt="Photo">
+              </div>
+              <div style="flex:1;">
+                <input type="file" id="photo-input" accept="image/jpeg,image/png,image/webp" style="display:none;" onchange="handlePhotoUpload(event)">
+                <div style="font-size:12px;color:var(--text2);line-height:1.6;margin-bottom:8px;">Upload a professional passport-size photo.<br>JPG, PNG or WebP, up to 10 MB.</div>
+                <div style="display:flex;gap:8px;">
+                  <button class="btn btn-ghost btn-sm" onclick="document.getElementById('photo-input').click()">📷 Choose Photo</button>
+                  <button class="btn btn-ghost btn-sm" id="photo-remove-btn" onclick="removePhoto()" style="display:none;color:var(--danger);border-color:var(--danger);">✕ Remove</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">First Name</label><input class="form-input" id="firstName" placeholder="John" oninput="updatePreview();calcStrength()"></div>
+          <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" id="lastName" placeholder="Doe" oninput="updatePreview();calcStrength()"></div>
+        </div>
+        <div class="form-row single">
+          <div class="form-group"><label class="form-label">Professional Title</label><input class="form-input" id="jobTitle" placeholder="Senior Software Engineer" oninput="updatePreview()"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" id="email" type="email" placeholder="john@example.com" oninput="updatePreview();calcStrength()"></div>
+          <div class="form-group"><label class="form-label">Phone</label><input type="tel" class="form-input" id="phone" placeholder="+91 98765 43210" maxlength="40" oninput="updatePreview()"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Location</label><input class="form-input" id="location" placeholder="New York, NY" oninput="updatePreview()"></div>
+          <div class="form-group"><label class="form-label">LinkedIn / Website</label><input class="form-input" id="linkedin" placeholder="linkedin.com/in/johndoe" oninput="updatePreview()"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor-section" id="section-summary">
+      <div class="editor-section-header">
+        <div class="editor-section-title">📝 Professional Summary</div>
+      </div>
+      <div class="editor-section-body">
+        <div class="form-group">
+          <textarea class="form-textarea" id="summary" rows="4" placeholder="Write a compelling 2–3 sentence summary..." oninput="updatePreview();calcStrength()" style="min-height:96px;"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor-section" id="section-experience">
+      <div class="editor-section-header">
+        <div class="editor-section-title">💼 Work Experience</div>
+      </div>
+      <div class="editor-section-body">
+        <div id="experience-list"></div>
+        <button class="add-btn" onclick="addExperience()">+ Add Experience</button>
+      </div>
+    </div>
+
+    <div class="editor-section" id="section-education">
+      <div class="editor-section-header"><div class="editor-section-title">🎓 Education</div></div>
+      <div class="editor-section-body">
+        <div id="education-list"></div>
+        <button class="add-btn" onclick="addEducation()">+ Add Education</button>
+      </div>
+    </div>
+
+    <div class="editor-section" id="section-skills">
+      <div class="editor-section-header">
+        <div class="editor-section-title">⚡ Skills</div>
+      </div>
+      <div class="editor-section-body">
+        <div class="skills-container" id="skills-container"></div>
+        <div style="display:flex;gap:8px;">
+          <input class="form-input" id="skill-input" placeholder="Type a skill and press Enter" style="flex:1;" onkeydown="if(event.key==='Enter'){addSkill();event.preventDefault()}">
+          <button class="btn btn-ghost" onclick="addSkill()">Add</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor-section" id="section-projects">
+      <div class="editor-section-header"><div class="editor-section-title">🔧 Projects</div></div>
+      <div class="editor-section-body">
+        <div id="projects-list"></div>
+        <button class="add-btn" onclick="addProject()">+ Add Project</button>
+      </div>
+    </div>
+
+  </div><!-- /editor -->
+
+  <!-- PREVIEW -->
+  <div class="preview-panel" id="preview-panel">
+    <div class="preview-header">
+      <div><span class="preview-title">Live preview</span><small id="page-info">A4 document</small></div><span class="preview-live">● Live</span>
+    </div>
+    <div class="preview-scroll">
+      <div class="resume-page-wrapper">
+        <div class="resume-page" id="resume-preview"></div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /app-shell -->
+
+<!-- MOBILE TABS -->
+<div class="mobile-tabs" id="mobile-tabs">
+  <div class="mobile-tabs-inner">
+    <button class="mobile-tab active" id="tab-edit" onclick="showMobilePanel('edit')"><span class="mobile-tab-icon">✏️</span>Edit</button>
+    <button class="mobile-tab" id="tab-preview" onclick="showMobilePanel('preview')"><span class="mobile-tab-icon">👁</span>Preview</button>
+    <button class="mobile-tab" id="tab-style" onclick="toggleSidebar()"><span class="mobile-tab-icon">🎨</span>Style</button>
+  </div>
+</div>
+
+<!-- AI OVERLAY removed -->
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="builder.js"></script>
+<script src="workspace.js"></script>
+</body>
+</html>

@@ -1,0 +1,432 @@
+  /* TEMPLATE: Executive */
+  .tpl-executive .resume-header { background: #1a2744; color: white; padding: 54px 50px 40px; }
+  .tpl-executive .r-name { font-size: 55px; font-weight: 700; margin-bottom: 7px; }
+  .tpl-executive .r-title { font-size: 23px; color: #c9a96e; font-style: italic; margin-bottom: 15px; }
+  .tpl-executive .r-contact { display: flex; flex-wrap: wrap; gap: 17px; font-size: 15px; opacity: 0.85; font-family: 'DM Sans', sans-serif; }
+  .tpl-executive .resume-body { padding: 40px 50px; }
+  .tpl-executive .r-section { margin-bottom: 33px; }
+  .tpl-executive .r-section-title { font-size: 15px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: #1a2744; border-bottom: 2px solid #c9a96e; padding-bottom: 8px; margin-bottom: 15px; font-family: 'DM Sans', sans-serif; }
+  .tpl-executive .r-entry { margin-bottom: 19px; }
+  .tpl-executive .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-executive .r-entry-company { font-size: 21px; font-weight: 700; }
+  .tpl-executive .r-entry-date { font-size: 15px; color: #666; font-family: 'DM Sans', sans-serif; }
+  .tpl-executive .r-entry-role { font-size: 17px; color: #555; font-style: italic; margin-bottom: 5px; }
+  .tpl-executive .r-entry-desc { font-size: 15px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-executive .r-skills-list { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tpl-executive .r-skill { background: #eef0f8; padding: 7px 18px; border-radius: 4px; font-size: 14px; color: #1a2744; font-family: 'DM Sans', sans-serif; font-weight: 500; }
+  .tpl-executive .r-summary { font-size: 15px; color: #333; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Modern */
+  .tpl-modern .resume-header { display: grid; grid-template-columns: auto 1fr; background: white; border-bottom: 4px solid #2563eb; padding: 40px 36px 30px; gap: 23px; align-items: center; }
+  .tpl-modern .r-avatar { width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg,#2563eb,#7c3aed); display: flex; align-items: center; justify-content: center; color: white; font-size: 35px; font-weight: 700; font-family: 'DM Sans', sans-serif; flex-shrink: 0; }
+  .tpl-modern .r-name { font-size: 41px; font-weight: 700; color: #111; margin-bottom: 2px; }
+  .tpl-modern .r-title { font-size: 19px; color: #2563eb; font-style: italic; margin-bottom: 9px; }
+  .tpl-modern .r-contact { font-size: 13px; color: #555; font-family: 'DM Sans', sans-serif; display: flex; flex-wrap: wrap; gap: 11px; }
+  .tpl-modern .resume-body { display: grid; grid-template-columns: 220px 1fr; }
+  .tpl-modern .r-sidebar { background: #f0f4ff; padding: 28px 20px; }
+  .tpl-modern .r-main { padding: 28px 24px; }
+  .tpl-modern .r-section { margin-bottom: 25px; }
+  .tpl-modern .r-section-title { font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #2563eb; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; }
+  .tpl-modern .r-entry { margin-bottom: 15px; }
+  .tpl-modern .r-entry-company { font-size: 18px; font-weight: 700; color: #111; }
+  .tpl-modern .r-entry-date { font-size: 12px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-modern .r-entry-role { font-size: 15px; color: #2563eb; font-style: italic; }
+  .tpl-modern .r-entry-desc { font-size: 13px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; margin-top: 6px; }
+  .tpl-modern .r-skills-list { display: flex; flex-direction: column; gap: 5px; }
+  .tpl-modern .r-skill { font-size: 13px; color: #333; font-family: 'DM Sans', sans-serif; }
+  .tpl-modern .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Minimal */
+  .tpl-minimal .resume-header { padding: 54px 50px 30px; border-bottom: 1px solid #ddd; }
+  .tpl-minimal .r-name { font-size: 57px; font-weight: 400; color: #111; letter-spacing: -2px; }
+  .tpl-minimal .r-title { font-size: 21px; color: #888; margin: 8px 0 18px; font-style: italic; }
+  .tpl-minimal .r-contact { font-size: 14px; color: #777; font-family: 'DM Sans', sans-serif; display: flex; gap: 19px; flex-wrap: wrap; }
+  .tpl-minimal .resume-body { padding: 32px 50px; }
+  .tpl-minimal .r-section { margin-bottom: 27px; display: grid; grid-template-columns: 130px 1fr; gap: 17px; }
+  .tpl-minimal .r-section-title { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #aaa; font-family: 'DM Sans', sans-serif; padding-top: 4px; }
+  .tpl-minimal .r-entry { margin-bottom: 15px; }
+  .tpl-minimal .r-entry-company { font-size: 20px; font-weight: 700; color: #111; }
+  .tpl-minimal .r-entry-date { font-size: 13px; color: #aaa; font-family: 'DM Sans', sans-serif; }
+  .tpl-minimal .r-entry-role { font-size: 16px; color: #555; }
+  .tpl-minimal .r-entry-desc { font-size: 14px; color: #444; font-family: 'DM Sans', sans-serif; line-height: 1.8; margin-top: 6px; }
+  .tpl-minimal .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-minimal .r-skill { font-size: 14px; color: #555; font-family: 'DM Sans', sans-serif; }
+  .tpl-minimal .r-skill::after { content: ' ·'; color: #ccc; }
+  .tpl-minimal .r-skill:last-child::after { content: ''; }
+  .tpl-minimal .r-summary { font-size: 15px; color: #444; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Classic */
+  .tpl-classic .resume-header { text-align: center; padding: 50px 50px 28px; border-bottom: 2px solid #222; }
+  .tpl-classic .r-name { font-size: 49px; font-weight: 700; text-transform: uppercase; letter-spacing: 7px; color: #111; }
+  .tpl-classic .r-title { font-size: 19px; color: #666; font-style: italic; margin: 10px 0; }
+  .tpl-classic .r-contact { font-size: 14px; color: #555; font-family: 'DM Sans', sans-serif; display: flex; justify-content: center; gap: 19px; margin-top: 10px; flex-wrap: wrap; }
+  .tpl-classic .resume-body { padding: 32px 50px; }
+  .tpl-classic .r-section { margin-bottom: 27px; }
+  .tpl-classic .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 4px; border-bottom: 1px solid #222; padding-bottom: 7px; margin-bottom: 13px; color: #111; font-family: 'DM Sans', sans-serif; }
+  .tpl-classic .r-entry { margin-bottom: 17px; }
+  .tpl-classic .r-entry-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px; }
+  .tpl-classic .r-entry-company { font-size: 21px; font-weight: 700; }
+  .tpl-classic .r-entry-date { font-size: 15px; color: #666; font-family: 'DM Sans', sans-serif; }
+  .tpl-classic .r-entry-role { font-size: 17px; font-style: italic; color: #444; }
+  .tpl-classic .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.9; margin-top: 6px; }
+  .tpl-classic .r-skills-list { font-size: 15px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 2.2; }
+  .tpl-classic .r-summary { font-size: 15px; color: #333; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+
+  /* TEMPLATE: Bold */
+  .tpl-bold .resume-header { background: #111; color: white; padding: 48px 50px 36px; border-left: 10px solid #f59e0b; }
+  .tpl-bold .r-name { font-size: 51px; font-weight: 700; color: #f59e0b; letter-spacing: 1px; margin-bottom: 5px; }
+  .tpl-bold .r-title { font-size: 21px; color: #ccc; margin-bottom: 15px; font-family: 'DM Sans', sans-serif; }
+  .tpl-bold .r-contact { display: flex; flex-wrap: wrap; gap: 17px; font-size: 14px; color: #aaa; font-family: 'DM Sans', sans-serif; }
+  .tpl-bold .resume-body { padding: 36px 50px; }
+  .tpl-bold .r-section { margin-bottom: 29px; }
+  .tpl-bold .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: #f59e0b; border-bottom: 2px solid #f59e0b; padding-bottom: 8px; margin-bottom: 15px; font-family: 'DM Sans', sans-serif; }
+  .tpl-bold .r-entry { margin-bottom: 19px; }
+  .tpl-bold .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-bold .r-entry-company { font-size: 21px; font-weight: 700; color: #111; }
+  .tpl-bold .r-entry-date { font-size: 14px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-bold .r-entry-role { font-size: 17px; color: #f59e0b; font-weight: 600; font-family: 'DM Sans', sans-serif; margin-bottom: 4px; }
+  .tpl-bold .r-entry-desc { font-size: 15px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.9; }
+  .tpl-bold .r-skills-list { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tpl-bold .r-skill { background: #111; color: #f59e0b; padding: 7px 18px; border-radius: 4px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; }
+  .tpl-bold .r-summary { font-size: 15px; color: #333; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Elegant */
+  .tpl-elegant .resume-header { padding: 56px 52px 30px; border-top: 4px double #b8860b; text-align: center; }
+  .tpl-elegant .r-name { font-size: 49px; font-weight: 400; color: #2c2c2c; letter-spacing: 8px; text-transform: uppercase; font-family: 'Playfair Display', serif; }
+  .tpl-elegant .r-title { font-size: 19px; color: #b8860b; font-style: italic; margin: 10px 0 18px; letter-spacing: 1.5px; }
+  .tpl-elegant .r-divider { border: none; border-top: 1px solid #d4af37; margin: 12px 0; }
+  .tpl-elegant .r-contact { display: flex; justify-content: center; gap: 21px; font-size: 14px; color: #666; font-family: 'DM Sans', sans-serif; flex-wrap: wrap; }
+  .tpl-elegant .resume-body { padding: 30px 52px; }
+  .tpl-elegant .r-section { margin-bottom: 27px; }
+  .tpl-elegant .r-section-title { font-size: 14px; font-weight: 400; text-transform: uppercase; letter-spacing: 5px; color: #b8860b; border-bottom: 1px solid #d4af37; padding-bottom: 8px; margin-bottom: 15px; font-family: 'DM Sans', sans-serif; text-align: center; }
+  .tpl-elegant .r-entry { margin-bottom: 17px; }
+  .tpl-elegant .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-elegant .r-entry-company { font-size: 20px; font-weight: 600; color: #2c2c2c; font-style: italic; }
+  .tpl-elegant .r-entry-date { font-size: 14px; color: #999; font-family: 'DM Sans', sans-serif; }
+  .tpl-elegant .r-entry-role { font-size: 16px; color: #b8860b; margin-bottom: 4px; font-family: 'DM Sans', sans-serif; }
+  .tpl-elegant .r-entry-desc { font-size: 14px; color: #444; font-family: 'DM Sans', sans-serif; line-height: 2; }
+  .tpl-elegant .r-skills-list { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
+  .tpl-elegant .r-skill { border: 1px solid #d4af37; color: #b8860b; padding: 7px 20px; border-radius: 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-elegant .r-summary { font-size: 15px; color: #444; line-height: 2.1; font-family: 'DM Sans', sans-serif; font-style: italic; text-align: center; }
+
+  /* TEMPLATE: Tech */
+  .tpl-tech .resume-header { background: #0d1117; color: white; padding: 42px 44px 34px; border-bottom: 1px solid #30363d; }
+  .tpl-tech .r-name { font-size: 43px; font-weight: 700; color: #58a6ff; font-family: 'DM Mono', 'Courier New', monospace; margin-bottom: 5px; }
+  .tpl-tech .r-name::before { content: '> '; color: #3fb950; font-size: 35px; }
+  .tpl-tech .r-title { font-size: 18px; color: #8b949e; font-family: 'DM Mono', 'Courier New', monospace; margin-bottom: 13px; }
+  .tpl-tech .r-contact { display: flex; flex-wrap: wrap; gap: 17px; font-size: 13px; color: #8b949e; font-family: 'DM Mono', 'Courier New', monospace; }
+  .tpl-tech .resume-body { padding: 32px 44px; }
+  .tpl-tech .r-section { margin-bottom: 25px; }
+  .tpl-tech .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; color: #3fb950; font-family: 'DM Mono', 'Courier New', monospace; margin-bottom: 13px; padding-bottom: 7px; border-bottom: 1px solid #21262d; }
+  .tpl-tech .r-section-title::before { content: '# '; color: #58a6ff; }
+  .tpl-tech .r-entry { margin-bottom: 17px; padding-left: 20px; border-left: 3px solid #21262d; }
+  .tpl-tech .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-tech .r-entry-company { font-size: 20px; font-weight: 700; color: #e6edf3; }
+  .tpl-tech .r-entry-date { font-size: 13px; color: #8b949e; font-family: 'DM Mono', 'Courier New', monospace; }
+  .tpl-tech .r-entry-role { font-size: 16px; color: #58a6ff; font-family: 'DM Sans', sans-serif; margin-bottom: 4px; }
+  .tpl-tech .r-entry-desc { font-size: 14px; color: #8b949e; font-family: 'DM Sans', sans-serif; line-height: 1.9; }
+  .tpl-tech .r-skills-list { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tpl-tech .r-skill { background: #161b22; border: 1px solid #30363d; color: #58a6ff; padding: 7px 18px; border-radius: 4px; font-size: 13px; font-family: 'DM Mono', 'Courier New', monospace; }
+  .tpl-tech .r-summary { font-size: 15px; color: #8b949e; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Sidebar */
+  .tpl-sidebar .resume-page-wrap { display: grid; grid-template-columns: 240px 1fr; min-height: 1123px; }
+  .tpl-sidebar .r-left { background: #1e3a5f; padding: 40px 24px; display: flex; flex-direction: column; gap: 25px; }
+  .tpl-sidebar .r-avatar-lg { width: 110px; height: 110px; border-radius: 50%; background: #2e5481; display: flex; align-items: center; justify-content: center; font-size: 39px; font-weight: 700; color: white; font-family: 'DM Sans', sans-serif; margin: 0 auto 8px; border: 4px solid #4a90d9; }
+  .tpl-sidebar .r-name { font-size: 20px; font-weight: 700; color: white; text-align: center; line-height: 1.3; margin-bottom: 2px; }
+  .tpl-sidebar .r-title { font-size: 13px; color: #90b8e0; text-align: center; font-family: 'DM Sans', sans-serif; margin-bottom: 7px; }
+  .tpl-sidebar .r-side-section { margin-bottom: 0; }
+  .tpl-sidebar .r-side-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #4a90d9; margin-bottom: 7px; font-family: 'DM Sans', sans-serif; border-bottom: 1px solid #2e5481; padding-bottom: 5px; }
+  .tpl-sidebar .r-contact-item { font-size: 11px; color: #b8d4f0; font-family: 'DM Sans', sans-serif; margin-bottom: 4px; word-break: break-all; }
+  .tpl-sidebar .r-skill-side { font-size: 11px; color: #b8d4f0; font-family: 'DM Sans', sans-serif; margin-bottom: 4px; padding-left: 10px; }
+  .tpl-sidebar .r-skill-side::before { content: '•'; color: #4a90d9; margin-right: 7px; }
+  .tpl-sidebar .r-right { padding: 40px 34px; }
+  .tpl-sidebar .r-section { margin-bottom: 25px; }
+  .tpl-sidebar .r-section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; color: #1e3a5f; border-bottom: 2px solid #1e3a5f; padding-bottom: 7px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-sidebar .r-entry { margin-bottom: 15px; }
+  .tpl-sidebar .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-sidebar .r-entry-company { font-size: 20px; font-weight: 700; color: #1e3a5f; }
+  .tpl-sidebar .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-sidebar .r-entry-role { font-size: 16px; color: #4a90d9; font-family: 'DM Sans', sans-serif; margin-bottom: 3px; }
+  .tpl-sidebar .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.9; }
+  .tpl-sidebar .r-summary { font-size: 15px; color: #333; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+
+  /* TEMPLATE: Crimson */
+  .tpl-crimson .resume-header { background: #8b0000; color: white; padding: 50px 50px 36px; }
+  .tpl-crimson .r-name { font-size: 53px; font-weight: 700; margin-bottom: 5px; letter-spacing: -1px; }
+  .tpl-crimson .r-title { font-size: 21px; color: #ffb3b3; font-style: italic; margin-bottom: 13px; }
+  .tpl-crimson .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: rgba(255,255,255,0.8); font-family: 'DM Sans', sans-serif; }
+  .tpl-crimson .resume-body { padding: 38px 50px; }
+  .tpl-crimson .r-section { margin-bottom: 29px; }
+  .tpl-crimson .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: #8b0000; border-left: 4px solid #8b0000; padding-left: 12px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-crimson .r-entry { margin-bottom: 17px; }
+  .tpl-crimson .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-crimson .r-entry-company { font-size: 19px; font-weight: 700; color: #1a1a1a; }
+  .tpl-crimson .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-crimson .r-entry-role { font-size: 15px; color: #8b0000; font-style: italic; margin-bottom: 3px; }
+  .tpl-crimson .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-crimson .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-crimson .r-skill { background: #fff0f0; border: 1px solid #ffb3b3; color: #8b0000; padding: 6px 16px; border-radius: 4px; font-size: 12px; font-family: 'DM Sans', sans-serif; font-weight: 500; }
+  .tpl-crimson .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Forest */
+  .tpl-forest .resume-header { background: #1a3a2a; color: white; padding: 48px 50px 34px; border-bottom: 4px solid #4caf7d; }
+  .tpl-forest .r-name { font-size: 51px; font-weight: 700; margin-bottom: 5px; }
+  .tpl-forest .r-title { font-size: 20px; color: #4caf7d; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-forest .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: rgba(255,255,255,0.75); font-family: 'DM Sans', sans-serif; }
+  .tpl-forest .resume-body { padding: 36px 50px; }
+  .tpl-forest .r-section { margin-bottom: 27px; }
+  .tpl-forest .r-section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; color: #1a3a2a; background: #e8f5ee; padding: 8px 14px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; border-left: 4px solid #4caf7d; }
+  .tpl-forest .r-entry { margin-bottom: 17px; }
+  .tpl-forest .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-forest .r-entry-company { font-size: 19px; font-weight: 700; color: #1a3a2a; }
+  .tpl-forest .r-entry-date { font-size: 13px; color: #777; font-family: 'DM Sans', sans-serif; }
+  .tpl-forest .r-entry-role { font-size: 15px; color: #4caf7d; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; }
+  .tpl-forest .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-forest .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-forest .r-skill { background: #e8f5ee; color: #1a3a2a; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; font-weight: 600; }
+  .tpl-forest .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Slate */
+  .tpl-slate .resume-header { background: #2d3748; color: white; padding: 50px 50px 36px; }
+  .tpl-slate .r-name { font-size: 53px; font-weight: 300; margin-bottom: 5px; letter-spacing: 2px; font-family: 'DM Sans', sans-serif; }
+  .tpl-slate .r-title { font-size: 19px; color: #90cdf4; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-slate .r-contact { display: flex; flex-wrap: wrap; gap: 17px; font-size: 12px; color: rgba(255,255,255,0.7); font-family: 'DM Sans', sans-serif; }
+  .tpl-slate .resume-body { display: grid; grid-template-columns: 1fr 240px; }
+  .tpl-slate .r-main { padding: 31px 31px 31px 47px; }
+  .tpl-slate .r-aside { background: #edf2f7; padding: 34px 28px; }
+  .tpl-slate .r-section { margin-bottom: 25px; }
+  .tpl-slate .r-section-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; color: #2d3748; border-bottom: 2px solid #90cdf4; padding-bottom: 6px; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; }
+  .tpl-slate .r-entry { margin-bottom: 15px; }
+  .tpl-slate .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-slate .r-entry-company { font-size: 18px; font-weight: 700; color: #2d3748; }
+  .tpl-slate .r-entry-date { font-size: 12px; color: #718096; font-family: 'DM Sans', sans-serif; }
+  .tpl-slate .r-entry-role { font-size: 14px; color: #4a90d9; font-family: 'DM Sans', sans-serif; margin-bottom: 2px; }
+  .tpl-slate .r-entry-desc { font-size: 13px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-slate .r-skills-list { display: flex; flex-direction: column; gap: 5px; }
+  .tpl-slate .r-skill { font-size: 12px; color: #2d3748; font-family: 'DM Sans', sans-serif; padding: 4px 0; border-bottom: 1px solid #cbd5e0; }
+  .tpl-slate .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Violet */
+  .tpl-violet .resume-header { background: linear-gradient(135deg, #6b21a8, #4c1d95); color: white; padding: 50px 50px 36px; }
+  .tpl-violet .r-name { font-size: 53px; font-weight: 700; margin-bottom: 5px; }
+  .tpl-violet .r-title { font-size: 20px; color: #ddd6fe; font-style: italic; margin-bottom: 13px; }
+  .tpl-violet .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: rgba(255,255,255,0.8); font-family: 'DM Sans', sans-serif; }
+  .tpl-violet .resume-body { padding: 38px 50px; }
+  .tpl-violet .r-section { margin-bottom: 27px; }
+  .tpl-violet .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #6b21a8; border-bottom: 2px solid #6b21a8; padding-bottom: 6px; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; }
+  .tpl-violet .r-entry { margin-bottom: 17px; }
+  .tpl-violet .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-violet .r-entry-company { font-size: 19px; font-weight: 700; color: #2d1b69; }
+  .tpl-violet .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-violet .r-entry-role { font-size: 15px; color: #6b21a8; font-style: italic; margin-bottom: 3px; }
+  .tpl-violet .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-violet .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-violet .r-skill { background: #f3e8ff; color: #6b21a8; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; font-weight: 500; }
+  .tpl-violet .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Coral */
+  .tpl-coral .resume-header { padding: 50px 50px 0; background: white; }
+  .tpl-coral .r-name { font-size: 55px; font-weight: 700; color: #1a1a1a; margin-bottom: 3px; }
+  .tpl-coral .r-title { font-size: 21px; color: #ff6b6b; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; }
+  .tpl-coral .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #666; font-family: 'DM Sans', sans-serif; margin-bottom: 17px; }
+  .tpl-coral .r-header-bar { height: 6px; background: linear-gradient(90deg, #ff6b6b, #ffa500, #ff6b6b); margin: 0; }
+  .tpl-coral .resume-body { padding: 36px 50px; }
+  .tpl-coral .r-section { margin-bottom: 27px; }
+  .tpl-coral .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #ff6b6b; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; display: flex; align-items: center; gap: 7px; }
+  .tpl-coral .r-section-title::after { content: ''; flex: 1; height: 1px; background: #ffd5d5; }
+  .tpl-coral .r-entry { margin-bottom: 17px; }
+  .tpl-coral .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-coral .r-entry-company { font-size: 19px; font-weight: 700; color: #1a1a1a; }
+  .tpl-coral .r-entry-date { font-size: 13px; color: #999; font-family: 'DM Sans', sans-serif; }
+  .tpl-coral .r-entry-role { font-size: 15px; color: #ff6b6b; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; }
+  .tpl-coral .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-coral .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-coral .r-skill { background: #fff0f0; color: #ff6b6b; padding: 6px 16px; border-radius: 6px; font-size: 12px; font-family: 'DM Sans', sans-serif; font-weight: 500; border: 1px solid #ffd5d5; }
+  .tpl-coral .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Obsidian */
+  .tpl-obsidian .resume-wrapper { background: #0a0a0a; min-height: 1123px; }
+  .tpl-obsidian .resume-header { background: #0a0a0a; color: white; padding: 54px 50px 36px; border-bottom: 1px solid #222; }
+  .tpl-obsidian .r-name { font-size: 55px; font-weight: 700; color: white; margin-bottom: 5px; letter-spacing: -1px; }
+  .tpl-obsidian .r-title { font-size: 21px; color: #888; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; font-weight: 300; }
+  .tpl-obsidian .r-contact { display: flex; flex-wrap: wrap; gap: 17px; font-size: 13px; color: #555; font-family: 'DM Sans', sans-serif; }
+  .tpl-obsidian .resume-body { background: #0a0a0a; padding: 40px 50px; }
+  .tpl-obsidian .r-section { margin-bottom: 29px; }
+  .tpl-obsidian .r-section-title { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 4px; color: #555; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-obsidian .r-entry { margin-bottom: 19px; border-left: 2px solid #222; padding-left: 18px; }
+  .tpl-obsidian .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-obsidian .r-entry-company { font-size: 19px; font-weight: 700; color: white; }
+  .tpl-obsidian .r-entry-date { font-size: 12px; color: #555; font-family: 'DM Sans', sans-serif; }
+  .tpl-obsidian .r-entry-role { font-size: 15px; color: #aaa; font-family: 'DM Sans', sans-serif; margin-bottom: 3px; }
+  .tpl-obsidian .r-entry-desc { font-size: 14px; color: #888; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-obsidian .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-obsidian .r-skill { border: 1px solid #333; color: #aaa; padding: 6px 16px; border-radius: 4px; font-size: 12px; font-family: 'DM Sans', sans-serif; }
+  .tpl-obsidian .r-summary { font-size: 14px; color: #888; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Teal */
+  .tpl-teal .resume-header { background: white; padding: 50px 50px 30px; }
+  .tpl-teal .r-accent-bar { height: 8px; background: linear-gradient(90deg, #0d9488, #06b6d4); }
+  .tpl-teal .r-name { font-size: 53px; font-weight: 700; color: #0d9488; margin-bottom: 3px; }
+  .tpl-teal .r-title { font-size: 20px; color: #333; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; }
+  .tpl-teal .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #666; font-family: 'DM Sans', sans-serif; }
+  .tpl-teal .resume-body { padding: 36px 50px; }
+  .tpl-teal .r-section { margin-bottom: 27px; }
+  .tpl-teal .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #0d9488; border-bottom: 2px solid #0d9488; padding-bottom: 7px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-teal .r-entry { margin-bottom: 17px; }
+  .tpl-teal .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-teal .r-entry-company { font-size: 19px; font-weight: 700; color: #1a1a1a; }
+  .tpl-teal .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-teal .r-entry-role { font-size: 15px; color: #0d9488; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; }
+  .tpl-teal .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-teal .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-teal .r-skill { background: #f0fdfa; color: #0d9488; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #99f6e4; }
+  .tpl-teal .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Copper */
+  .tpl-copper .resume-header { background: #1c1410; color: white; padding: 50px 50px 36px; border-bottom: 3px solid #b87333; }
+  .tpl-copper .r-name { font-size: 51px; font-weight: 700; color: #b87333; margin-bottom: 5px; font-family: 'Playfair Display', serif; }
+  .tpl-copper .r-title { font-size: 19px; color: #d4956a; margin-bottom: 13px; font-style: italic; }
+  .tpl-copper .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #999; font-family: 'DM Sans', sans-serif; }
+  .tpl-copper .resume-body { background: #faf8f5; padding: 38px 50px; }
+  .tpl-copper .r-section { margin-bottom: 27px; }
+  .tpl-copper .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: #b87333; border-bottom: 1px solid #d4c5b0; padding-bottom: 7px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-copper .r-entry { margin-bottom: 17px; }
+  .tpl-copper .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-copper .r-entry-company { font-size: 19px; font-weight: 700; color: #1c1410; font-family: 'Playfair Display', serif; }
+  .tpl-copper .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-copper .r-entry-role { font-size: 15px; color: #b87333; margin-bottom: 3px; font-style: italic; }
+  .tpl-copper .r-entry-desc { font-size: 14px; color: #444; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-copper .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-copper .r-skill { background: #1c1410; color: #b87333; padding: 6px 16px; border-radius: 4px; font-size: 12px; font-family: 'DM Sans', sans-serif; font-weight: 500; }
+  .tpl-copper .r-summary { font-size: 14px; color: #444; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Ice */
+  .tpl-ice .resume-header { background: linear-gradient(180deg, #e0f2fe, #f0f9ff); padding: 50px 50px 36px; border-bottom: 2px solid #bae6fd; }
+  .tpl-ice .r-name { font-size: 53px; font-weight: 700; color: #0369a1; margin-bottom: 5px; }
+  .tpl-ice .r-title { font-size: 20px; color: #0ea5e9; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-ice .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #0369a1; font-family: 'DM Sans', sans-serif; }
+  .tpl-ice .resume-body { padding: 36px 50px; background: white; }
+  .tpl-ice .r-section { margin-bottom: 27px; }
+  .tpl-ice .r-section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.5px; color: #0369a1; background: #e0f2fe; padding: 8px 14px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; border-radius: 4px; }
+  .tpl-ice .r-entry { margin-bottom: 17px; }
+  .tpl-ice .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-ice .r-entry-company { font-size: 19px; font-weight: 700; color: #0369a1; }
+  .tpl-ice .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-ice .r-entry-role { font-size: 15px; color: #0ea5e9; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; }
+  .tpl-ice .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-ice .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-ice .r-skill { background: #e0f2fe; color: #0369a1; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #bae6fd; }
+  .tpl-ice .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Noir */
+  .tpl-noir .resume-header { background: white; padding: 50px 50px 36px; border-top: 8px solid #111; }
+  .tpl-noir .r-name { font-size: 55px; font-weight: 900; color: #111; margin-bottom: 3px; letter-spacing: -2px; text-transform: uppercase; font-family: 'DM Sans', sans-serif; }
+  .tpl-noir .r-title { font-size: 19px; color: #666; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; font-weight: 300; letter-spacing: 4px; text-transform: uppercase; }
+  .tpl-noir .r-contact { display: flex; flex-wrap: wrap; gap: 17px; font-size: 12px; color: #555; font-family: 'DM Sans', sans-serif; }
+  .tpl-noir .resume-body { padding: 36px 50px; }
+  .tpl-noir .r-section { margin-bottom: 27px; }
+  .tpl-noir .r-section-title { font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: 5px; color: #111; border-bottom: 3px solid #111; padding-bottom: 6px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-noir .r-entry { margin-bottom: 17px; }
+  .tpl-noir .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-noir .r-entry-company { font-size: 19px; font-weight: 900; color: #111; font-family: 'DM Sans', sans-serif; text-transform: uppercase; letter-spacing: 1px; }
+  .tpl-noir .r-entry-date { font-size: 11px; color: #888; font-family: 'DM Sans', sans-serif; letter-spacing: 1px; }
+  .tpl-noir .r-entry-role { font-size: 14px; color: #555; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; font-weight: 300; }
+  .tpl-noir .r-entry-desc { font-size: 13px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.9; }
+  .tpl-noir .r-skills-list { display: flex; flex-wrap: wrap; gap: 3px; }
+  .tpl-noir .r-skill { border: 2px solid #111; color: #111; padding: 5px 14px; font-size: 11px; font-family: 'DM Sans', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+  .tpl-noir .r-summary { font-size: 14px; color: #444; line-height: 2; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Rose */
+  .tpl-rose .resume-header { background: #fff1f2; padding: 50px 50px 36px; border-bottom: 3px solid #fb7185; }
+  .tpl-rose .r-name { font-size: 53px; font-weight: 700; color: #9f1239; margin-bottom: 5px; font-family: 'Playfair Display', serif; }
+  .tpl-rose .r-title { font-size: 20px; color: #fb7185; margin-bottom: 13px; font-style: italic; font-family: 'DM Sans', sans-serif; }
+  .tpl-rose .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #9f1239; font-family: 'DM Sans', sans-serif; }
+  .tpl-rose .resume-body { padding: 36px 50px; background: white; }
+  .tpl-rose .r-section { margin-bottom: 27px; }
+  .tpl-rose .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #9f1239; border-bottom: 2px solid #fda4af; padding-bottom: 6px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-rose .r-entry { margin-bottom: 17px; }
+  .tpl-rose .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-rose .r-entry-company { font-size: 19px; font-weight: 700; color: #1a1a1a; font-family: 'Playfair Display', serif; }
+  .tpl-rose .r-entry-date { font-size: 13px; color: #999; font-family: 'DM Sans', sans-serif; }
+  .tpl-rose .r-entry-role { font-size: 15px; color: #fb7185; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; font-style: italic; }
+  .tpl-rose .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-rose .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-rose .r-skill { background: #fff1f2; color: #9f1239; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #fda4af; }
+  .tpl-rose .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Sand */
+  .tpl-sand .resume-header { background: #fdf6ec; padding: 50px 50px 36px; border-bottom: 3px solid #c9a96e; }
+  .tpl-sand .r-name { font-size: 53px; font-weight: 700; color: #5c3d1e; margin-bottom: 5px; font-family: 'Playfair Display', serif; }
+  .tpl-sand .r-title { font-size: 20px; color: #c9a96e; margin-bottom: 13px; font-style: italic; }
+  .tpl-sand .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #8c6a42; font-family: 'DM Sans', sans-serif; }
+  .tpl-sand .resume-body { background: white; padding: 38px 50px; }
+  .tpl-sand .r-section { margin-bottom: 27px; }
+  .tpl-sand .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: #5c3d1e; border-bottom: 2px solid #c9a96e; padding-bottom: 6px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-sand .r-entry { margin-bottom: 17px; }
+  .tpl-sand .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-sand .r-entry-company { font-size: 19px; font-weight: 700; color: #5c3d1e; font-family: 'Playfair Display', serif; }
+  .tpl-sand .r-entry-date { font-size: 13px; color: #8c6a42; font-family: 'DM Sans', sans-serif; }
+  .tpl-sand .r-entry-role { font-size: 15px; color: #c9a96e; margin-bottom: 3px; font-style: italic; }
+  .tpl-sand .r-entry-desc { font-size: 14px; color: #444; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-sand .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-sand .r-skill { background: #fdf6ec; color: #5c3d1e; padding: 6px 16px; border-radius: 4px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #c9a96e; }
+  .tpl-sand .r-summary { font-size: 14px; color: #444; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Midnight */
+  .tpl-midnight .resume-header { background: #0f172a; color: white; padding: 50px 50px 36px; }
+  .tpl-midnight .r-name { font-size: 53px; font-weight: 700; color: #f8fafc; margin-bottom: 5px; }
+  .tpl-midnight .r-title { font-size: 20px; color: #94a3b8; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-midnight .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #64748b; font-family: 'DM Sans', sans-serif; }
+  .tpl-midnight .resume-body { background: #0f172a; padding: 36px 50px; }
+  .tpl-midnight .r-section { margin-bottom: 27px; }
+  .tpl-midnight .r-section-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: #38bdf8; border-bottom: 1px solid #1e293b; padding-bottom: 8px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-midnight .r-entry { margin-bottom: 17px; }
+  .tpl-midnight .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-midnight .r-entry-company { font-size: 19px; font-weight: 700; color: #f1f5f9; }
+  .tpl-midnight .r-entry-date { font-size: 12px; color: #64748b; font-family: 'DM Sans', sans-serif; }
+  .tpl-midnight .r-entry-role { font-size: 15px; color: #38bdf8; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; }
+  .tpl-midnight .r-entry-desc { font-size: 14px; color: #94a3b8; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-midnight .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-midnight .r-skill { background: #1e293b; color: #38bdf8; padding: 6px 16px; border-radius: 6px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #334155; }
+  .tpl-midnight .r-summary { font-size: 14px; color: #94a3b8; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Mint */
+  .tpl-mint .resume-header { background: white; padding: 50px 50px 36px; }
+  .tpl-mint .r-accent-line { height: 5px; background: linear-gradient(90deg, #10b981, #6ee7b7); margin-bottom: 25px; }
+  .tpl-mint .r-name { font-size: 53px; font-weight: 700; color: #064e3b; margin-bottom: 5px; }
+  .tpl-mint .r-title { font-size: 20px; color: #10b981; margin-bottom: 11px; font-family: 'DM Sans', sans-serif; }
+  .tpl-mint .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: #555; font-family: 'DM Sans', sans-serif; }
+  .tpl-mint .resume-body { padding: 36px 50px; }
+  .tpl-mint .r-section { margin-bottom: 27px; }
+  .tpl-mint .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #064e3b; border-left: 5px solid #10b981; padding-left: 12px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-mint .r-entry { margin-bottom: 17px; }
+  .tpl-mint .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-mint .r-entry-company { font-size: 19px; font-weight: 700; color: #064e3b; }
+  .tpl-mint .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-mint .r-entry-role { font-size: 15px; color: #10b981; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; }
+  .tpl-mint .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-mint .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-mint .r-skill { background: #ecfdf5; color: #064e3b; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #6ee7b7; }
+  .tpl-mint .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
+  /* TEMPLATE: Dusk */
+  .tpl-dusk .resume-header { background: linear-gradient(135deg, #1e1b4b, #312e81); color: white; padding: 50px 50px 36px; }
+  .tpl-dusk .r-name { font-size: 53px; font-weight: 700; color: white; margin-bottom: 5px; }
+  .tpl-dusk .r-title { font-size: 20px; color: #a5b4fc; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-dusk .r-contact { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; color: rgba(255,255,255,0.65); font-family: 'DM Sans', sans-serif; }
+  .tpl-dusk .resume-body { background: white; padding: 38px 50px; }
+  .tpl-dusk .r-section { margin-bottom: 27px; }
+  .tpl-dusk .r-section-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #312e81; border-bottom: 2px solid #a5b4fc; padding-bottom: 7px; margin-bottom: 13px; font-family: 'DM Sans', sans-serif; }
+  .tpl-dusk .r-entry { margin-bottom: 17px; }
+  .tpl-dusk .r-entry-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px; }
+  .tpl-dusk .r-entry-company { font-size: 19px; font-weight: 700; color: #1e1b4b; }
+  .tpl-dusk .r-entry-date { font-size: 13px; color: #888; font-family: 'DM Sans', sans-serif; }
+  .tpl-dusk .r-entry-role { font-size: 15px; color: #6366f1; margin-bottom: 3px; font-family: 'DM Sans', sans-serif; font-style: italic; }
+  .tpl-dusk .r-entry-desc { font-size: 14px; color: #333; font-family: 'DM Sans', sans-serif; line-height: 1.8; }
+  .tpl-dusk .r-skills-list { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tpl-dusk .r-skill { background: #eef2ff; color: #312e81; padding: 6px 16px; border-radius: 20px; font-size: 12px; font-family: 'DM Sans', sans-serif; border: 1px solid #a5b4fc; }
+  .tpl-dusk .r-summary { font-size: 14px; color: #333; line-height: 1.9; font-family: 'DM Sans', sans-serif; }
+
