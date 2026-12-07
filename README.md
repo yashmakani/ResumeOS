@@ -1,44 +1,98 @@
-# ResumeOS — Resume workspace
 
-A static, browser-based resume builder. No backend, login, database, API key or build process required. The existing 23 resume templates and six editing sections are retained.
+# CVOS — Online Resume Builder
 
-## Run locally or deploy
+A modern, responsive resume builder that helps users create professional resumes without complicated design tools or technical knowledge.
 
-- Extract the entire ZIP. Keep all files and the `assets` folder together.
-- Recommended: serve the folder over HTTP for reliable local storage. Run `python -m http.server 8000` from this folder and visit `http://localhost:8000/` in your browser.
-- Alternatively, deploy the folder as a static site to your existing hosting provider. The homepage remains `index.html`; `about.html` remains the builder, so existing URLs still work.
-- Opening the files directly may work, but local-storage behavior for file URLs varies by browser.
+🌐 **Live Website:** [https://cvos.netlify.app](https://cvos.netlify.app)
 
-## Main features
+## Overview
 
-- Responsive landing page with 23 rendered sample templates, category filters, FAQs, a sample workspace illustration and a link to the actual interactive demo (`about.html?demo=1`).
-- Resume editor: personal info, summary, experience, education, skills and projects; optional photo, 23 templates and live preview.
-- Automatic draft saving in local storage (same browser and device, if allowed). Reset clears resume data. Demo edits do not save. There is no cloud sync.
-- PDF button opens the native browser print dialog. Select Save as PDF, A4, disable headers/footers and enable background graphics if offered. Review the page breaks, especially for long or two-column resumes. PDF output is text-based; ATS compatibility has not been certified.
-- No AI writing or PDF/DOCX importing in this version. No fake reviews, hiring claims or user metrics.
+CVOS is a browser-based resume-building application designed for students, freshers, working professionals, and job seekers.
 
-## File structure
+It provides customizable resume templates, real-time editing, instant previews, and PDF downloads through a simple and user-friendly interface.
 
-| File | Purpose |
-| --- | --- |
-| index.html | Landing page and template gallery |
-| landing.css / landing.js | Landing-page design and interactions |
-| about.html | Builder interface and form fields |
-| builder-base.css / builder-ui.css | Existing base builder CSS and refreshed workspace design |
-| template-preview.css | Shared 23 resume layouts for the builder and gallery |
-| builder.js | Resume renderer and editing/print functions |
-| workspace.js | Local draft management, sample data and responsive/accessibility setup |
-| assets/icon.svg | Product icon and favicon |
+## Key Features
 
-## Privacy and dependencies
+- 23 professional resume templates
+- Real-time resume editing and live preview
+- ATS-friendly template options
+- Resume customization
+- High-quality PDF export
+- Profile photo upload and validation
+- Automatic local draft saving
+- Sample resume data
+- Reset and start-over functionality
+- Responsive desktop and mobile interface
+- SEO-optimized landing page
+- No account registration required
+- No backend or database required
 
-Resume data stays in the browser; draft data is stored in local storage, not encrypted. Do not store sensitive information on shared devices. Google Fonts are loaded externally when reachable, with local system font fallbacks. Hosting providers may collect ordinary access logs.
+## Tech Stack
 
-## QA scope
+| Technology | Purpose |
+|------------|---------|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Application functionality |
+| Local Storage | Resume draft storage |
+| Netlify | Hosting and deployment |
 
-JavaScript syntax, template renderer output for all 23 templates (sample inputs with a mocked DOM), contact-link escaping, HTML duplicate IDs, nested anchors and local asset paths were checked. Real browser rendering, print output and touch interactions were not tested in the editing environment because browser navigation was blocked by environment policy. Verify these on the deployed site, particularly multi-page PDF print and mobile layout.
+## Getting Started
 
-Originally developed by Yash Makani.
+### 1. Download the Project
 
-## SEO
-The homepage and new `resume-writing-guide.html` have on-page SEO, social metadata and crawlable content. See `SEO-SETUP.md` for live-domain configuration. Run `configure-seo.py` with the actual public HTTPS URL to generate the sitemap and absolute canonical/social URLs before deployment. The builder is deliberately excluded from indexing to avoid workspace and demo variants competing with the homepage.
+Clone this repository or download it as a ZIP file.
+
+### 2. Run Locally
+
+- Extract the downloaded project.
+- Open the project folder.
+- Open `index.html` in your browser.
+
+No additional dependencies, API keys, or database configuration are required.
+
+## How It Works
+
+1. Open the resume builder.
+2. Choose a professional resume template.
+3. Enter your personal and professional details.
+4. Customize your resume.
+5. Review the live preview.
+6. Download your resume as a PDF.
+
+## SEO Implementation
+
+- Search engine optimized metadata
+- Open Graph metadata
+- Structured data
+- Sitemap support
+- Responsive page structure
+- SEO-friendly landing page
+
+## Privacy
+
+Resume drafts are stored locally in the user's browser. The application does not require a dedicated backend or database to store resume information.
+
+## Project Objective
+
+CVOS was developed to simplify the resume creation process and make professional resume-building tools accessible to everyone.
+
+The project focuses on usability, clean design, accessibility, and a seamless user experience.
+
+## Deployment
+
+The application is deployed on Netlify.
+
+**Live Demo:** https://cvos.netlify.app
+
+## Developer
+
+Designed and developed as an independent software project.
+
+## Feedback & Contributions
+
+Suggestions, feature requests, bug reports, and contributions are welcome through GitHub Issues.
+
+---
+
+**CVOS — Build Your Resume. Shape Your Future.**
